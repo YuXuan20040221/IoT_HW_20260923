@@ -142,11 +142,11 @@
                 "ElementName": "平均溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "Temperature": "12"
+                        "Temperature": "11"
                       }
                     ]
                   },
@@ -282,11 +282,11 @@
                 "ElementName": "最高溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxTemperature": "13"
+                        "MaxTemperature": "12"
                       }
                     ]
                   },
@@ -422,7 +422,7 @@
                 "ElementName": "最低溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -562,7 +562,7 @@
                 "ElementName": "平均露點溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -702,11 +702,11 @@
                 "ElementName": "平均相對濕度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "RelativeHumidity": "90"
+                        "RelativeHumidity": "91"
                       }
                     ]
                   },
@@ -842,11 +842,11 @@
                 "ElementName": "最高體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxApparentTemperature": "7"
+                        "MaxApparentTemperature": "5"
                       }
                     ]
                   },
@@ -982,7 +982,7 @@
                 "ElementName": "最低體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -1122,11 +1122,11 @@
                 "ElementName": "最大舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxComfortIndex": "13",
+                        "MaxComfortIndex": "12",
                         "MaxComfortIndexDescription": "寒冷"
                       }
                     ]
@@ -1277,7 +1277,7 @@
                 "ElementName": "最小舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -1432,7 +1432,7 @@
                 "ElementName": "風速",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -1587,7 +1587,7 @@
                 "ElementName": "風向",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -1727,7 +1727,7 @@
                 "ElementName": "12小時降雨機率",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -1867,7 +1867,7 @@
                 "ElementName": "天氣現象",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -2097,11 +2097,11 @@
                 "ElementName": "天氣預報綜合描述",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "WeatherDescription": "陰短暫陣雨。降雨機率100%。溫度攝氏11至13度。寒冷。偏北風 風速>= 6級(每秒>= 11公尺)。相對濕度90%。"
+                        "WeatherDescription": "陰短暫陣雨。降雨機率100%。溫度攝氏11至12度。寒冷。偏北風 風速>= 6級(每秒>= 11公尺)。相對濕度91%。"
                       }
                     ]
                   },
@@ -2245,11 +2245,11 @@
                 "ElementName": "平均溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "Temperature": "16"
+                        "Temperature": "15"
                       }
                     ]
                   },
@@ -2385,11 +2385,11 @@
                 "ElementName": "最高溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxTemperature": "18"
+                        "MaxTemperature": "16"
                       }
                     ]
                   },
@@ -2525,7 +2525,7 @@
                 "ElementName": "最低溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -2665,11 +2665,11 @@
                 "ElementName": "平均露點溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "DewPoint": "14"
+                        "DewPoint": "13"
                       }
                     ]
                   },
@@ -2805,11 +2805,11 @@
                 "ElementName": "平均相對濕度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "RelativeHumidity": "86"
+                        "RelativeHumidity": "85"
                       }
                     ]
                   },
@@ -2945,11 +2945,11 @@
                 "ElementName": "最高體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxApparentTemperature": "17"
+                        "MaxApparentTemperature": "15"
                       }
                     ]
                   },
@@ -3085,7 +3085,7 @@
                 "ElementName": "最低體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -3225,11 +3225,11 @@
                 "ElementName": "最大舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxComfortIndex": "17",
+                        "MaxComfortIndex": "16",
                         "MaxComfortIndexDescription": "稍有寒意"
                       }
                     ]
@@ -3380,7 +3380,7 @@
                 "ElementName": "最小舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -3535,12 +3535,12 @@
                 "ElementName": "風速",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "WindSpeed": "4",
-                        "BeaufortScale": "3"
+                        "WindSpeed": "3",
+                        "BeaufortScale": "2"
                       }
                     ]
                   },
@@ -3690,7 +3690,7 @@
                 "ElementName": "風向",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -3830,7 +3830,7 @@
                 "ElementName": "12小時降雨機率",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -3970,7 +3970,7 @@
                 "ElementName": "天氣現象",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -4200,11 +4200,11 @@
                 "ElementName": "天氣預報綜合描述",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "WeatherDescription": "陰短暫陣雨。降雨機率70%。溫度攝氏15至18度。寒冷至稍有寒意。東北風 風速3級(每秒4公尺)。相對濕度86%。"
+                        "WeatherDescription": "陰短暫陣雨。降雨機率70%。溫度攝氏15至16度。寒冷至稍有寒意。東北風 風速2級(每秒3公尺)。相對濕度85%。"
                       }
                     ]
                   },
@@ -4348,11 +4348,11 @@
                 "ElementName": "平均溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "Temperature": "20"
+                        "Temperature": "18"
                       }
                     ]
                   },
@@ -4488,11 +4488,11 @@
                 "ElementName": "最高溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxTemperature": "21"
+                        "MaxTemperature": "20"
                       }
                     ]
                   },
@@ -4628,7 +4628,7 @@
                 "ElementName": "最低溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -4768,11 +4768,11 @@
                 "ElementName": "平均露點溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "DewPoint": "19"
+                        "DewPoint": "18"
                       }
                     ]
                   },
@@ -4908,7 +4908,7 @@
                 "ElementName": "平均相對濕度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -5048,11 +5048,11 @@
                 "ElementName": "最高體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxApparentTemperature": "23"
+                        "MaxApparentTemperature": "21"
                       }
                     ]
                   },
@@ -5061,7 +5061,7 @@
                     "EndTime": "2026-12-20T18:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxApparentTemperature": "18"
+                        "MaxApparentTemperature": "17"
                       }
                     ]
                   },
@@ -5188,11 +5188,11 @@
                 "ElementName": "最低體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MinApparentTemperature": "18"
+                        "MinApparentTemperature": "17"
                       }
                     ]
                   },
@@ -5328,11 +5328,11 @@
                 "ElementName": "最大舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxComfortIndex": "21",
+                        "MaxComfortIndex": "20",
                         "MaxComfortIndexDescription": "舒適"
                       }
                     ]
@@ -5483,7 +5483,7 @@
                 "ElementName": "最小舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -5638,7 +5638,7 @@
                 "ElementName": "風速",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -5793,7 +5793,7 @@
                 "ElementName": "風向",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -5933,11 +5933,11 @@
                 "ElementName": "12小時降雨機率",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "ProbabilityOfPrecipitation": "100"
+                        "ProbabilityOfPrecipitation": "80"
                       }
                     ]
                   },
@@ -6073,7 +6073,7 @@
                 "ElementName": "天氣現象",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -6303,11 +6303,11 @@
                 "ElementName": "天氣預報綜合描述",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "WeatherDescription": "陰短暫陣雨。降雨機率100%。溫度攝氏17至21度。稍有寒意至舒適。西北風 風速2級(每秒2公尺)。相對濕度94%。"
+                        "WeatherDescription": "陰短暫陣雨。降雨機率80%。溫度攝氏17至20度。稍有寒意至舒適。西北風 風速2級(每秒2公尺)。相對濕度94%。"
                       }
                     ]
                   },
@@ -6451,11 +6451,11 @@
                 "ElementName": "平均溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "Temperature": "17"
+                        "Temperature": "16"
                       }
                     ]
                   },
@@ -6591,11 +6591,11 @@
                 "ElementName": "最高溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxTemperature": "19"
+                        "MaxTemperature": "17"
                       }
                     ]
                   },
@@ -6731,7 +6731,7 @@
                 "ElementName": "最低溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -6871,11 +6871,11 @@
                 "ElementName": "平均露點溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "DewPoint": "16"
+                        "DewPoint": "15"
                       }
                     ]
                   },
@@ -7011,11 +7011,11 @@
                 "ElementName": "平均相對濕度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "RelativeHumidity": "92"
+                        "RelativeHumidity": "91"
                       }
                     ]
                   },
@@ -7151,11 +7151,11 @@
                 "ElementName": "最高體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxApparentTemperature": "19"
+                        "MaxApparentTemperature": "16"
                       }
                     ]
                   },
@@ -7291,7 +7291,7 @@
                 "ElementName": "最低體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -7431,11 +7431,11 @@
                 "ElementName": "最大舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxComfortIndex": "19",
+                        "MaxComfortIndex": "17",
                         "MaxComfortIndexDescription": "稍有寒意"
                       }
                     ]
@@ -7586,7 +7586,7 @@
                 "ElementName": "最小舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -7741,7 +7741,7 @@
                 "ElementName": "風速",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -7896,7 +7896,7 @@
                 "ElementName": "風向",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -8036,7 +8036,7 @@
                 "ElementName": "12小時降雨機率",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -8176,7 +8176,7 @@
                 "ElementName": "天氣現象",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -8406,11 +8406,11 @@
                 "ElementName": "天氣預報綜合描述",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "WeatherDescription": "陰陣雨。降雨機率100%。溫度攝氏15至19度。寒冷至稍有寒意。東北風 風速3級(每秒5公尺)。相對濕度92%。"
+                        "WeatherDescription": "陰陣雨。降雨機率100%。溫度攝氏15至17度。寒冷至稍有寒意。東北風 風速3級(每秒5公尺)。相對濕度91%。"
                       }
                     ]
                   },
@@ -8554,11 +8554,11 @@
                 "ElementName": "平均溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "Temperature": "17"
+                        "Temperature": "16"
                       }
                     ]
                   },
@@ -8694,11 +8694,11 @@
                 "ElementName": "最高溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxTemperature": "19"
+                        "MaxTemperature": "17"
                       }
                     ]
                   },
@@ -8834,7 +8834,7 @@
                 "ElementName": "最低溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -8974,11 +8974,11 @@
                 "ElementName": "平均露點溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "DewPoint": "16"
+                        "DewPoint": "15"
                       }
                     ]
                   },
@@ -9114,11 +9114,11 @@
                 "ElementName": "平均相對濕度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "RelativeHumidity": "96"
+                        "RelativeHumidity": "95"
                       }
                     ]
                   },
@@ -9254,11 +9254,11 @@
                 "ElementName": "最高體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxApparentTemperature": "20"
+                        "MaxApparentTemperature": "15"
                       }
                     ]
                   },
@@ -9394,7 +9394,7 @@
                 "ElementName": "最低體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -9534,11 +9534,11 @@
                 "ElementName": "最大舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxComfortIndex": "19",
+                        "MaxComfortIndex": "17",
                         "MaxComfortIndexDescription": "稍有寒意"
                       }
                     ]
@@ -9689,7 +9689,7 @@
                 "ElementName": "最小舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -9844,7 +9844,7 @@
                 "ElementName": "風速",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -9999,7 +9999,7 @@
                 "ElementName": "風向",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -10139,7 +10139,7 @@
                 "ElementName": "12小時降雨機率",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -10279,7 +10279,7 @@
                 "ElementName": "天氣現象",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -10509,11 +10509,11 @@
                 "ElementName": "天氣預報綜合描述",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "WeatherDescription": "陰陣雨。降雨機率100%。溫度攝氏15至19度。寒冷至稍有寒意。東北風 風速4級(每秒6公尺)。相對濕度96%。"
+                        "WeatherDescription": "陰陣雨。降雨機率100%。溫度攝氏15至17度。寒冷至稍有寒意。東北風 風速4級(每秒6公尺)。相對濕度95%。"
                       }
                     ]
                   },
@@ -10657,11 +10657,11 @@
                 "ElementName": "平均溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "Temperature": "19"
+                        "Temperature": "18"
                       }
                     ]
                   },
@@ -10797,11 +10797,11 @@
                 "ElementName": "最高溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxTemperature": "21"
+                        "MaxTemperature": "19"
                       }
                     ]
                   },
@@ -10937,7 +10937,7 @@
                 "ElementName": "最低溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -11077,11 +11077,11 @@
                 "ElementName": "平均露點溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "DewPoint": "17"
+                        "DewPoint": "16"
                       }
                     ]
                   },
@@ -11217,11 +11217,11 @@
                 "ElementName": "平均相對濕度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "RelativeHumidity": "90"
+                        "RelativeHumidity": "89"
                       }
                     ]
                   },
@@ -11357,11 +11357,11 @@
                 "ElementName": "最高體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxApparentTemperature": "21"
+                        "MaxApparentTemperature": "16"
                       }
                     ]
                   },
@@ -11497,7 +11497,7 @@
                 "ElementName": "最低體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -11637,12 +11637,12 @@
                 "ElementName": "最大舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxComfortIndex": "21",
-                        "MaxComfortIndexDescription": "舒適"
+                        "MaxComfortIndex": "18",
+                        "MaxComfortIndexDescription": "稍有寒意"
                       }
                     ]
                   },
@@ -11792,7 +11792,7 @@
                 "ElementName": "最小舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -11947,7 +11947,7 @@
                 "ElementName": "風速",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -12102,7 +12102,7 @@
                 "ElementName": "風向",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -12242,7 +12242,7 @@
                 "ElementName": "12小時降雨機率",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -12255,7 +12255,7 @@
                     "EndTime": "2026-12-20T18:00:00+08:00",
                     "ElementValue": [
                       {
-                        "ProbabilityOfPrecipitation": "20"
+                        "ProbabilityOfPrecipitation": "30"
                       }
                     ]
                   },
@@ -12382,7 +12382,7 @@
                 "ElementName": "天氣現象",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -12396,8 +12396,8 @@
                     "EndTime": "2026-12-20T18:00:00+08:00",
                     "ElementValue": [
                       {
-                        "Weather": "陰天",
-                        "WeatherCode": "07"
+                        "Weather": "陰短暫陣雨",
+                        "WeatherCode": "11"
                       }
                     ]
                   },
@@ -12612,11 +12612,11 @@
                 "ElementName": "天氣預報綜合描述",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "WeatherDescription": "陰短暫陣雨。降雨機率80%。溫度攝氏17至21度。稍有寒意至舒適。偏北風 風速5級(每秒8公尺)。相對濕度90%。"
+                        "WeatherDescription": "陰短暫陣雨。降雨機率80%。溫度攝氏17至19度。稍有寒意。偏北風 風速5級(每秒8公尺)。相對濕度89%。"
                       }
                     ]
                   },
@@ -12625,7 +12625,7 @@
                     "EndTime": "2026-12-20T18:00:00+08:00",
                     "ElementValue": [
                       {
-                        "WeatherDescription": "陰天。降雨機率20%。溫度攝氏15至17度。寒冷至稍有寒意。偏北風 風速5級(每秒8公尺)。相對濕度82%。"
+                        "WeatherDescription": "陰短暫陣雨。降雨機率30%。溫度攝氏15至17度。寒冷至稍有寒意。偏北風 風速5級(每秒8公尺)。相對濕度82%。"
                       }
                     ]
                   },
@@ -12760,11 +12760,11 @@
                 "ElementName": "平均溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "Temperature": "20"
+                        "Temperature": "18"
                       }
                     ]
                   },
@@ -12900,11 +12900,11 @@
                 "ElementName": "最高溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxTemperature": "21"
+                        "MaxTemperature": "19"
                       }
                     ]
                   },
@@ -13040,7 +13040,7 @@
                 "ElementName": "最低溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -13180,11 +13180,11 @@
                 "ElementName": "平均露點溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "DewPoint": "20"
+                        "DewPoint": "18"
                       }
                     ]
                   },
@@ -13320,11 +13320,11 @@
                 "ElementName": "平均相對濕度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "RelativeHumidity": "97"
+                        "RelativeHumidity": "96"
                       }
                     ]
                   },
@@ -13460,11 +13460,11 @@
                 "ElementName": "最高體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxApparentTemperature": "23"
+                        "MaxApparentTemperature": "20"
                       }
                     ]
                   },
@@ -13600,7 +13600,7 @@
                 "ElementName": "最低體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -13740,11 +13740,11 @@
                 "ElementName": "最大舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxComfortIndex": "21",
+                        "MaxComfortIndex": "20",
                         "MaxComfortIndexDescription": "舒適"
                       }
                     ]
@@ -13895,7 +13895,7 @@
                 "ElementName": "最小舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -14050,7 +14050,7 @@
                 "ElementName": "風速",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -14205,7 +14205,7 @@
                 "ElementName": "風向",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -14345,11 +14345,11 @@
                 "ElementName": "12小時降雨機率",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "ProbabilityOfPrecipitation": "80"
+                        "ProbabilityOfPrecipitation": "70"
                       }
                     ]
                   },
@@ -14485,7 +14485,7 @@
                 "ElementName": "天氣現象",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -14715,11 +14715,11 @@
                 "ElementName": "天氣預報綜合描述",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "WeatherDescription": "陰短暫陣雨。降雨機率80%。溫度攝氏17至21度。稍有寒意至舒適。偏北風 風速3級(每秒4公尺)。相對濕度97%。"
+                        "WeatherDescription": "陰短暫陣雨。降雨機率70%。溫度攝氏17至19度。稍有寒意至舒適。偏北風 風速3級(每秒4公尺)。相對濕度96%。"
                       }
                     ]
                   },
@@ -14863,11 +14863,11 @@
                 "ElementName": "平均溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "Temperature": "19"
+                        "Temperature": "17"
                       }
                     ]
                   },
@@ -15003,11 +15003,11 @@
                 "ElementName": "最高溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxTemperature": "21"
+                        "MaxTemperature": "18"
                       }
                     ]
                   },
@@ -15143,7 +15143,7 @@
                 "ElementName": "最低溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -15283,11 +15283,11 @@
                 "ElementName": "平均露點溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "DewPoint": "18"
+                        "DewPoint": "17"
                       }
                     ]
                   },
@@ -15423,7 +15423,7 @@
                 "ElementName": "平均相對濕度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -15563,11 +15563,11 @@
                 "ElementName": "最高體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxApparentTemperature": "22"
+                        "MaxApparentTemperature": "17"
                       }
                     ]
                   },
@@ -15703,7 +15703,7 @@
                 "ElementName": "最低體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -15843,12 +15843,12 @@
                 "ElementName": "最大舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxComfortIndex": "21",
-                        "MaxComfortIndexDescription": "舒適"
+                        "MaxComfortIndex": "18",
+                        "MaxComfortIndexDescription": "稍有寒意"
                       }
                     ]
                   },
@@ -15998,7 +15998,7 @@
                 "ElementName": "最小舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -16153,7 +16153,7 @@
                 "ElementName": "風速",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -16308,7 +16308,7 @@
                 "ElementName": "風向",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -16448,7 +16448,7 @@
                 "ElementName": "12小時降雨機率",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -16588,7 +16588,7 @@
                 "ElementName": "天氣現象",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -16818,11 +16818,11 @@
                 "ElementName": "天氣預報綜合描述",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "WeatherDescription": "陰短暫陣雨。降雨機率70%。溫度攝氏16至21度。稍有寒意至舒適。偏北風 風速3級(每秒5公尺)。相對濕度93%。"
+                        "WeatherDescription": "陰短暫陣雨。降雨機率70%。溫度攝氏16至18度。稍有寒意。偏北風 風速3級(每秒5公尺)。相對濕度93%。"
                       }
                     ]
                   },
@@ -16966,11 +16966,11 @@
                 "ElementName": "平均溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "Temperature": "19"
+                        "Temperature": "18"
                       }
                     ]
                   },
@@ -17106,11 +17106,11 @@
                 "ElementName": "最高溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxTemperature": "21"
+                        "MaxTemperature": "19"
                       }
                     ]
                   },
@@ -17246,7 +17246,7 @@
                 "ElementName": "最低溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -17386,11 +17386,11 @@
                 "ElementName": "平均露點溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "DewPoint": "18"
+                        "DewPoint": "17"
                       }
                     ]
                   },
@@ -17526,11 +17526,11 @@
                 "ElementName": "平均相對濕度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "RelativeHumidity": "91"
+                        "RelativeHumidity": "90"
                       }
                     ]
                   },
@@ -17666,11 +17666,11 @@
                 "ElementName": "最高體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxApparentTemperature": "22"
+                        "MaxApparentTemperature": "17"
                       }
                     ]
                   },
@@ -17806,7 +17806,7 @@
                 "ElementName": "最低體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -17946,12 +17946,12 @@
                 "ElementName": "最大舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxComfortIndex": "21",
-                        "MaxComfortIndexDescription": "舒適"
+                        "MaxComfortIndex": "19",
+                        "MaxComfortIndexDescription": "稍有寒意"
                       }
                     ]
                   },
@@ -18101,7 +18101,7 @@
                 "ElementName": "最小舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -18256,7 +18256,7 @@
                 "ElementName": "風速",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -18411,7 +18411,7 @@
                 "ElementName": "風向",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -18551,7 +18551,7 @@
                 "ElementName": "12小時降雨機率",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -18691,12 +18691,12 @@
                 "ElementName": "天氣現象",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "Weather": "陰時多雲短暫陣雨",
-                        "WeatherCode": "10"
+                        "Weather": "陰短暫陣雨",
+                        "WeatherCode": "11"
                       }
                     ]
                   },
@@ -18921,11 +18921,11 @@
                 "ElementName": "天氣預報綜合描述",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "WeatherDescription": "陰時多雲短暫陣雨。降雨機率30%。溫度攝氏17至21度。稍有寒意至舒適。偏北風 風速4級(每秒7公尺)。相對濕度91%。"
+                        "WeatherDescription": "陰短暫陣雨。降雨機率30%。溫度攝氏17至19度。稍有寒意。偏北風 風速4級(每秒7公尺)。相對濕度90%。"
                       }
                     ]
                   },
@@ -19069,11 +19069,11 @@
                 "ElementName": "平均溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "Temperature": "22"
+                        "Temperature": "20"
                       }
                     ]
                   },
@@ -19209,11 +19209,11 @@
                 "ElementName": "最高溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxTemperature": "24"
+                        "MaxTemperature": "22"
                       }
                     ]
                   },
@@ -19349,7 +19349,7 @@
                 "ElementName": "最低溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -19489,11 +19489,11 @@
                 "ElementName": "平均露點溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "DewPoint": "21"
+                        "DewPoint": "20"
                       }
                     ]
                   },
@@ -19629,11 +19629,11 @@
                 "ElementName": "平均相對濕度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "RelativeHumidity": "94"
+                        "RelativeHumidity": "91"
                       }
                     ]
                   },
@@ -19769,11 +19769,11 @@
                 "ElementName": "最高體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxApparentTemperature": "26"
+                        "MaxApparentTemperature": "23"
                       }
                     ]
                   },
@@ -19909,7 +19909,7 @@
                 "ElementName": "最低體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -20049,11 +20049,11 @@
                 "ElementName": "最大舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxComfortIndex": "23",
+                        "MaxComfortIndex": "22",
                         "MaxComfortIndexDescription": "舒適"
                       }
                     ]
@@ -20204,7 +20204,7 @@
                 "ElementName": "最小舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -20359,7 +20359,7 @@
                 "ElementName": "風速",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -20514,7 +20514,7 @@
                 "ElementName": "風向",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -20654,7 +20654,7 @@
                 "ElementName": "12小時降雨機率",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -20794,12 +20794,12 @@
                 "ElementName": "天氣現象",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "Weather": "多雲短暫陣雨",
-                        "WeatherCode": "08"
+                        "Weather": "多雲時陰短暫陣雨",
+                        "WeatherCode": "09"
                       }
                     ]
                   },
@@ -20808,8 +20808,8 @@
                     "EndTime": "2026-12-20T18:00:00+08:00",
                     "ElementValue": [
                       {
-                        "Weather": "多雲時陰短暫雨",
-                        "WeatherCode": "09"
+                        "Weather": "陰時多雲短暫陣雨",
+                        "WeatherCode": "10"
                       }
                     ]
                   },
@@ -21024,11 +21024,11 @@
                 "ElementName": "天氣預報綜合描述",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "WeatherDescription": "多雲短暫陣雨。降雨機率30%。溫度攝氏19至24度。稍有寒意至舒適。西北風 風速2級(每秒3公尺)。相對濕度94%。"
+                        "WeatherDescription": "多雲時陰短暫陣雨。降雨機率30%。溫度攝氏19至22度。稍有寒意至舒適。西北風 風速2級(每秒3公尺)。相對濕度91%。"
                       }
                     ]
                   },
@@ -21037,7 +21037,7 @@
                     "EndTime": "2026-12-20T18:00:00+08:00",
                     "ElementValue": [
                       {
-                        "WeatherDescription": "多雲時陰短暫雨。降雨機率40%。溫度攝氏18至21度。稍有寒意至舒適。西北風 風速3級(每秒4公尺)。相對濕度86%。"
+                        "WeatherDescription": "陰時多雲短暫陣雨。降雨機率40%。溫度攝氏18至21度。稍有寒意至舒適。西北風 風速3級(每秒4公尺)。相對濕度86%。"
                       }
                     ]
                   },
@@ -21172,11 +21172,11 @@
                 "ElementName": "平均溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "Temperature": "23"
+                        "Temperature": "21"
                       }
                     ]
                   },
@@ -21312,11 +21312,11 @@
                 "ElementName": "最高溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxTemperature": "24"
+                        "MaxTemperature": "22"
                       }
                     ]
                   },
@@ -21452,11 +21452,11 @@
                 "ElementName": "最低溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MinTemperature": "22"
+                        "MinTemperature": "21"
                       }
                     ]
                   },
@@ -21592,11 +21592,11 @@
                 "ElementName": "平均露點溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "DewPoint": "20"
+                        "DewPoint": "19"
                       }
                     ]
                   },
@@ -21732,11 +21732,11 @@
                 "ElementName": "平均相對濕度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "RelativeHumidity": "85"
+                        "RelativeHumidity": "84"
                       }
                     ]
                   },
@@ -21872,11 +21872,11 @@
                 "ElementName": "最高體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxApparentTemperature": "27"
+                        "MaxApparentTemperature": "24"
                       }
                     ]
                   },
@@ -22012,11 +22012,11 @@
                 "ElementName": "最低體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MinApparentTemperature": "23"
+                        "MinApparentTemperature": "22"
                       }
                     ]
                   },
@@ -22152,11 +22152,11 @@
                 "ElementName": "最大舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxComfortIndex": "23",
+                        "MaxComfortIndex": "21",
                         "MaxComfortIndexDescription": "舒適"
                       }
                     ]
@@ -22307,11 +22307,11 @@
                 "ElementName": "最小舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MinComfortIndex": "21",
+                        "MinComfortIndex": "20",
                         "MinComfortIndexDescription": "舒適"
                       }
                     ]
@@ -22462,7 +22462,7 @@
                 "ElementName": "風速",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -22617,7 +22617,7 @@
                 "ElementName": "風向",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -22757,7 +22757,7 @@
                 "ElementName": "12小時降雨機率",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -22897,12 +22897,12 @@
                 "ElementName": "天氣現象",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "Weather": "晴時多雲",
-                        "WeatherCode": "02"
+                        "Weather": "多雲",
+                        "WeatherCode": "04"
                       }
                     ]
                   },
@@ -23127,11 +23127,11 @@
                 "ElementName": "天氣預報綜合描述",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "WeatherDescription": "晴時多雲。降雨機率20%。溫度攝氏22至24度。舒適。西北風 風速2級(每秒2公尺)。相對濕度85%。"
+                        "WeatherDescription": "多雲。降雨機率20%。溫度攝氏21至22度。舒適。西北風 風速2級(每秒2公尺)。相對濕度84%。"
                       }
                     ]
                   },
@@ -23275,11 +23275,11 @@
                 "ElementName": "平均溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "Temperature": "22"
+                        "Temperature": "20"
                       }
                     ]
                   },
@@ -23415,11 +23415,11 @@
                 "ElementName": "最高溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxTemperature": "23"
+                        "MaxTemperature": "22"
                       }
                     ]
                   },
@@ -23555,11 +23555,11 @@
                 "ElementName": "最低溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MinTemperature": "20"
+                        "MinTemperature": "19"
                       }
                     ]
                   },
@@ -23695,7 +23695,7 @@
                 "ElementName": "平均露點溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -23835,11 +23835,11 @@
                 "ElementName": "平均相對濕度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "RelativeHumidity": "87"
+                        "RelativeHumidity": "88"
                       }
                     ]
                   },
@@ -23975,11 +23975,11 @@
                 "ElementName": "最高體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxApparentTemperature": "25"
+                        "MaxApparentTemperature": "23"
                       }
                     ]
                   },
@@ -24115,7 +24115,7 @@
                 "ElementName": "最低體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -24255,11 +24255,11 @@
                 "ElementName": "最大舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxComfortIndex": "22",
+                        "MaxComfortIndex": "21",
                         "MaxComfortIndexDescription": "舒適"
                       }
                     ]
@@ -24410,7 +24410,7 @@
                 "ElementName": "最小舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -24565,7 +24565,7 @@
                 "ElementName": "風速",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -24720,7 +24720,7 @@
                 "ElementName": "風向",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -24860,7 +24860,7 @@
                 "ElementName": "12小時降雨機率",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -25000,12 +25000,12 @@
                 "ElementName": "天氣現象",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "Weather": "多雲時陰",
-                        "WeatherCode": "05"
+                        "Weather": "陰天",
+                        "WeatherCode": "07"
                       }
                     ]
                   },
@@ -25230,11 +25230,11 @@
                 "ElementName": "天氣預報綜合描述",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "WeatherDescription": "多雲時陰。降雨機率20%。溫度攝氏20至23度。稍有寒意至舒適。東北風 風速>= 6級(每秒>= 11公尺)。相對濕度87%。"
+                        "WeatherDescription": "陰天。降雨機率20%。溫度攝氏19至22度。稍有寒意至舒適。東北風 風速>= 6級(每秒>= 11公尺)。相對濕度88%。"
                       }
                     ]
                   },
@@ -25378,11 +25378,11 @@
                 "ElementName": "平均溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "Temperature": "19"
+                        "Temperature": "18"
                       }
                     ]
                   },
@@ -25518,11 +25518,11 @@
                 "ElementName": "最高溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxTemperature": "21"
+                        "MaxTemperature": "19"
                       }
                     ]
                   },
@@ -25658,7 +25658,7 @@
                 "ElementName": "最低溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -25798,11 +25798,11 @@
                 "ElementName": "平均露點溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "DewPoint": "17"
+                        "DewPoint": "16"
                       }
                     ]
                   },
@@ -25938,11 +25938,11 @@
                 "ElementName": "平均相對濕度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "RelativeHumidity": "88"
+                        "RelativeHumidity": "89"
                       }
                     ]
                   },
@@ -26078,11 +26078,11 @@
                 "ElementName": "最高體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxApparentTemperature": "18"
+                        "MaxApparentTemperature": "13"
                       }
                     ]
                   },
@@ -26218,7 +26218,7 @@
                 "ElementName": "最低體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -26358,12 +26358,12 @@
                 "ElementName": "最大舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxComfortIndex": "20",
-                        "MaxComfortIndexDescription": "舒適"
+                        "MaxComfortIndex": "18",
+                        "MaxComfortIndexDescription": "稍有寒意"
                       }
                     ]
                   },
@@ -26513,7 +26513,7 @@
                 "ElementName": "最小舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -26668,7 +26668,7 @@
                 "ElementName": "風速",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -26823,11 +26823,11 @@
                 "ElementName": "風向",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "WindDirection": "偏北風"
+                        "WindDirection": "東北風"
                       }
                     ]
                   },
@@ -26963,11 +26963,11 @@
                 "ElementName": "12小時降雨機率",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "ProbabilityOfPrecipitation": "100"
+                        "ProbabilityOfPrecipitation": "80"
                       }
                     ]
                   },
@@ -27103,7 +27103,7 @@
                 "ElementName": "天氣現象",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -27333,11 +27333,11 @@
                 "ElementName": "天氣預報綜合描述",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "WeatherDescription": "陰短暫陣雨。降雨機率100%。溫度攝氏17至21度。稍有寒意至舒適。偏北風 風速>= 6級(每秒>= 11公尺)。相對濕度88%。"
+                        "WeatherDescription": "陰短暫陣雨。降雨機率80%。溫度攝氏17至19度。稍有寒意。東北風 風速>= 6級(每秒>= 11公尺)。相對濕度89%。"
                       }
                     ]
                   },
@@ -27481,11 +27481,11 @@
                 "ElementName": "平均溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "Temperature": "19"
+                        "Temperature": "18"
                       }
                     ]
                   },
@@ -27621,11 +27621,11 @@
                 "ElementName": "最高溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxTemperature": "20"
+                        "MaxTemperature": "19"
                       }
                     ]
                   },
@@ -27761,7 +27761,7 @@
                 "ElementName": "最低溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -27901,11 +27901,11 @@
                 "ElementName": "平均露點溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "DewPoint": "18"
+                        "DewPoint": "17"
                       }
                     ]
                   },
@@ -28041,11 +28041,11 @@
                 "ElementName": "平均相對濕度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "RelativeHumidity": "91"
+                        "RelativeHumidity": "90"
                       }
                     ]
                   },
@@ -28181,11 +28181,11 @@
                 "ElementName": "最高體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxApparentTemperature": "19"
+                        "MaxApparentTemperature": "16"
                       }
                     ]
                   },
@@ -28194,7 +28194,7 @@
                     "EndTime": "2026-12-20T18:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxApparentTemperature": "14"
+                        "MaxApparentTemperature": "13"
                       }
                     ]
                   },
@@ -28321,11 +28321,11 @@
                 "ElementName": "最低體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MinApparentTemperature": "14"
+                        "MinApparentTemperature": "13"
                       }
                     ]
                   },
@@ -28461,12 +28461,12 @@
                 "ElementName": "最大舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxComfortIndex": "20",
-                        "MaxComfortIndexDescription": "舒適"
+                        "MaxComfortIndex": "19",
+                        "MaxComfortIndexDescription": "稍有寒意"
                       }
                     ]
                   },
@@ -28616,7 +28616,7 @@
                 "ElementName": "最小舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -28771,7 +28771,7 @@
                 "ElementName": "風速",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -28926,7 +28926,7 @@
                 "ElementName": "風向",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -29066,7 +29066,7 @@
                 "ElementName": "12小時降雨機率",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -29206,7 +29206,7 @@
                 "ElementName": "天氣現象",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -29436,11 +29436,11 @@
                 "ElementName": "天氣預報綜合描述",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "WeatherDescription": "陰陣雨。降雨機率100%。溫度攝氏17至20度。稍有寒意至舒適。偏北風 風速4級(每秒7公尺)。相對濕度91%。"
+                        "WeatherDescription": "陰陣雨。降雨機率100%。溫度攝氏17至19度。稍有寒意。偏北風 風速4級(每秒7公尺)。相對濕度90%。"
                       }
                     ]
                   },
@@ -29584,11 +29584,11 @@
                 "ElementName": "平均溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "Temperature": "17"
+                        "Temperature": "16"
                       }
                     ]
                   },
@@ -29724,11 +29724,11 @@
                 "ElementName": "最高溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxTemperature": "19"
+                        "MaxTemperature": "17"
                       }
                     ]
                   },
@@ -29864,7 +29864,7 @@
                 "ElementName": "最低溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -30004,11 +30004,11 @@
                 "ElementName": "平均露點溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "DewPoint": "16"
+                        "DewPoint": "15"
                       }
                     ]
                   },
@@ -30144,11 +30144,11 @@
                 "ElementName": "平均相對濕度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "RelativeHumidity": "91"
+                        "RelativeHumidity": "90"
                       }
                     ]
                   },
@@ -30284,11 +30284,11 @@
                 "ElementName": "最高體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxApparentTemperature": "19"
+                        "MaxApparentTemperature": "15"
                       }
                     ]
                   },
@@ -30424,7 +30424,7 @@
                 "ElementName": "最低體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -30564,11 +30564,11 @@
                 "ElementName": "最大舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxComfortIndex": "19",
+                        "MaxComfortIndex": "17",
                         "MaxComfortIndexDescription": "稍有寒意"
                       }
                     ]
@@ -30719,7 +30719,7 @@
                 "ElementName": "最小舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -30874,7 +30874,7 @@
                 "ElementName": "風速",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -31029,7 +31029,7 @@
                 "ElementName": "風向",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -31169,7 +31169,7 @@
                 "ElementName": "12小時降雨機率",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -31309,12 +31309,12 @@
                 "ElementName": "天氣現象",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "Weather": "陰時多雲陣雨",
-                        "WeatherCode": "13"
+                        "Weather": "陰陣雨",
+                        "WeatherCode": "14"
                       }
                     ]
                   },
@@ -31539,11 +31539,11 @@
                 "ElementName": "天氣預報綜合描述",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "WeatherDescription": "陰時多雲陣雨。降雨機率100%。溫度攝氏15至19度。寒冷至稍有寒意。東北風 風速3級(每秒5公尺)。相對濕度91%。"
+                        "WeatherDescription": "陰陣雨。降雨機率100%。溫度攝氏15至17度。寒冷至稍有寒意。東北風 風速3級(每秒5公尺)。相對濕度90%。"
                       }
                     ]
                   },
@@ -31687,11 +31687,11 @@
                 "ElementName": "平均溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "Temperature": "19"
+                        "Temperature": "17"
                       }
                     ]
                   },
@@ -31827,11 +31827,11 @@
                 "ElementName": "最高溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxTemperature": "21"
+                        "MaxTemperature": "19"
                       }
                     ]
                   },
@@ -31967,7 +31967,7 @@
                 "ElementName": "最低溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -32107,11 +32107,11 @@
                 "ElementName": "平均露點溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "DewPoint": "18"
+                        "DewPoint": "17"
                       }
                     ]
                   },
@@ -32247,7 +32247,7 @@
                 "ElementName": "平均相對濕度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -32387,11 +32387,11 @@
                 "ElementName": "最高體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxApparentTemperature": "23"
+                        "MaxApparentTemperature": "18"
                       }
                     ]
                   },
@@ -32527,7 +32527,7 @@
                 "ElementName": "最低體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -32667,12 +32667,12 @@
                 "ElementName": "最大舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxComfortIndex": "21",
-                        "MaxComfortIndexDescription": "舒適"
+                        "MaxComfortIndex": "19",
+                        "MaxComfortIndexDescription": "稍有寒意"
                       }
                     ]
                   },
@@ -32822,7 +32822,7 @@
                 "ElementName": "最小舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -32977,7 +32977,7 @@
                 "ElementName": "風速",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -33132,7 +33132,7 @@
                 "ElementName": "風向",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -33272,7 +33272,7 @@
                 "ElementName": "12小時降雨機率",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -33412,12 +33412,12 @@
                 "ElementName": "天氣現象",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "Weather": "陰時多雲短暫陣雨",
-                        "WeatherCode": "10"
+                        "Weather": "陰短暫陣雨",
+                        "WeatherCode": "11"
                       }
                     ]
                   },
@@ -33642,11 +33642,11 @@
                 "ElementName": "天氣預報綜合描述",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "WeatherDescription": "陰時多雲短暫陣雨。降雨機率60%。溫度攝氏16至21度。稍有寒意至舒適。偏北風 風速3級(每秒4公尺)。相對濕度94%。"
+                        "WeatherDescription": "陰短暫陣雨。降雨機率60%。溫度攝氏16至19度。稍有寒意。偏北風 風速3級(每秒4公尺)。相對濕度94%。"
                       }
                     ]
                   },
@@ -33790,11 +33790,11 @@
                 "ElementName": "平均溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "Temperature": "18"
+                        "Temperature": "17"
                       }
                     ]
                   },
@@ -33930,11 +33930,11 @@
                 "ElementName": "最高溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxTemperature": "20"
+                        "MaxTemperature": "18"
                       }
                     ]
                   },
@@ -34070,7 +34070,7 @@
                 "ElementName": "最低溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -34210,7 +34210,7 @@
                 "ElementName": "平均露點溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -34350,7 +34350,7 @@
                 "ElementName": "平均相對濕度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -34490,11 +34490,11 @@
                 "ElementName": "最高體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxApparentTemperature": "22"
+                        "MaxApparentTemperature": "19"
                       }
                     ]
                   },
@@ -34630,7 +34630,7 @@
                 "ElementName": "最低體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -34770,12 +34770,12 @@
                 "ElementName": "最大舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxComfortIndex": "20",
-                        "MaxComfortIndexDescription": "舒適"
+                        "MaxComfortIndex": "18",
+                        "MaxComfortIndexDescription": "稍有寒意"
                       }
                     ]
                   },
@@ -34925,7 +34925,7 @@
                 "ElementName": "最小舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -35080,7 +35080,7 @@
                 "ElementName": "風速",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -35235,7 +35235,7 @@
                 "ElementName": "風向",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -35375,7 +35375,7 @@
                 "ElementName": "12小時降雨機率",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -35515,7 +35515,7 @@
                 "ElementName": "天氣現象",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -35745,11 +35745,11 @@
                 "ElementName": "天氣預報綜合描述",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "WeatherDescription": "陰陣雨。降雨機率100%。溫度攝氏16至20度。稍有寒意至舒適。西北風 風速2級(每秒2公尺)。相對濕度91%。"
+                        "WeatherDescription": "陰陣雨。降雨機率100%。溫度攝氏16至18度。稍有寒意。西北風 風速2級(每秒2公尺)。相對濕度91%。"
                       }
                     ]
                   },
@@ -35893,11 +35893,11 @@
                 "ElementName": "平均溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "Temperature": "21"
+                        "Temperature": "20"
                       }
                     ]
                   },
@@ -36033,11 +36033,11 @@
                 "ElementName": "最高溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxTemperature": "24"
+                        "MaxTemperature": "22"
                       }
                     ]
                   },
@@ -36173,7 +36173,7 @@
                 "ElementName": "最低溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -36313,11 +36313,11 @@
                 "ElementName": "平均露點溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "DewPoint": "20"
+                        "DewPoint": "19"
                       }
                     ]
                   },
@@ -36453,11 +36453,11 @@
                 "ElementName": "平均相對濕度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "RelativeHumidity": "87"
+                        "RelativeHumidity": "88"
                       }
                     ]
                   },
@@ -36593,11 +36593,11 @@
                 "ElementName": "最高體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxApparentTemperature": "25"
+                        "MaxApparentTemperature": "23"
                       }
                     ]
                   },
@@ -36733,7 +36733,7 @@
                 "ElementName": "最低體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -36873,11 +36873,11 @@
                 "ElementName": "最大舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxComfortIndex": "23",
+                        "MaxComfortIndex": "21",
                         "MaxComfortIndexDescription": "舒適"
                       }
                     ]
@@ -37028,7 +37028,7 @@
                 "ElementName": "最小舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -37183,7 +37183,7 @@
                 "ElementName": "風速",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -37338,7 +37338,7 @@
                 "ElementName": "風向",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -37478,7 +37478,7 @@
                 "ElementName": "12小時降雨機率",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -37618,12 +37618,12 @@
                 "ElementName": "天氣現象",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "Weather": "多雲短暫陣雨",
-                        "WeatherCode": "08"
+                        "Weather": "陰短暫陣雨",
+                        "WeatherCode": "11"
                       }
                     ]
                   },
@@ -37632,8 +37632,8 @@
                     "EndTime": "2026-12-20T18:00:00+08:00",
                     "ElementValue": [
                       {
-                        "Weather": "多雲時陰短暫雨",
-                        "WeatherCode": "09"
+                        "Weather": "陰時多雲短暫陣雨",
+                        "WeatherCode": "10"
                       }
                     ]
                   },
@@ -37848,11 +37848,11 @@
                 "ElementName": "天氣預報綜合描述",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "WeatherDescription": "多雲短暫陣雨。降雨機率30%。溫度攝氏19至24度。稍有寒意至舒適。偏北風 風速3級(每秒4公尺)。相對濕度87%。"
+                        "WeatherDescription": "陰短暫陣雨。降雨機率30%。溫度攝氏19至22度。稍有寒意至舒適。偏北風 風速3級(每秒4公尺)。相對濕度88%。"
                       }
                     ]
                   },
@@ -37861,7 +37861,7 @@
                     "EndTime": "2026-12-20T18:00:00+08:00",
                     "ElementValue": [
                       {
-                        "WeatherDescription": "多雲時陰短暫雨。降雨機率30%。溫度攝氏19至22度。稍有寒意至舒適。偏北風 風速3級(每秒4公尺)。相對濕度78%。"
+                        "WeatherDescription": "陰時多雲短暫陣雨。降雨機率30%。溫度攝氏19至22度。稍有寒意至舒適。偏北風 風速3級(每秒4公尺)。相對濕度78%。"
                       }
                     ]
                   },
@@ -37996,11 +37996,11 @@
                 "ElementName": "平均溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "Temperature": "18"
+                        "Temperature": "17"
                       }
                     ]
                   },
@@ -38136,11 +38136,11 @@
                 "ElementName": "最高溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxTemperature": "20"
+                        "MaxTemperature": "18"
                       }
                     ]
                   },
@@ -38276,7 +38276,7 @@
                 "ElementName": "最低溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -38416,11 +38416,11 @@
                 "ElementName": "平均露點溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "DewPoint": "17"
+                        "DewPoint": "16"
                       }
                     ]
                   },
@@ -38556,7 +38556,7 @@
                 "ElementName": "平均相對濕度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -38696,11 +38696,11 @@
                 "ElementName": "最高體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxApparentTemperature": "21"
+                        "MaxApparentTemperature": "18"
                       }
                     ]
                   },
@@ -38836,7 +38836,7 @@
                 "ElementName": "最低體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -38976,12 +38976,12 @@
                 "ElementName": "最大舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxComfortIndex": "20",
-                        "MaxComfortIndexDescription": "舒適"
+                        "MaxComfortIndex": "18",
+                        "MaxComfortIndexDescription": "稍有寒意"
                       }
                     ]
                   },
@@ -39131,7 +39131,7 @@
                 "ElementName": "最小舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -39286,12 +39286,12 @@
                 "ElementName": "風速",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "WindSpeed": "4",
-                        "BeaufortScale": "3"
+                        "WindSpeed": "3",
+                        "BeaufortScale": "2"
                       }
                     ]
                   },
@@ -39441,7 +39441,7 @@
                 "ElementName": "風向",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -39581,7 +39581,7 @@
                 "ElementName": "12小時降雨機率",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -39721,7 +39721,7 @@
                 "ElementName": "天氣現象",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -39951,11 +39951,11 @@
                 "ElementName": "天氣預報綜合描述",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "WeatherDescription": "陰陣雨。降雨機率100%。溫度攝氏16至20度。稍有寒意至舒適。西北風 風速3級(每秒4公尺)。相對濕度91%。"
+                        "WeatherDescription": "陰陣雨。降雨機率100%。溫度攝氏16至18度。稍有寒意。西北風 風速2級(每秒3公尺)。相對濕度91%。"
                       }
                     ]
                   },
@@ -40099,11 +40099,11 @@
                 "ElementName": "平均溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "Temperature": "19"
+                        "Temperature": "18"
                       }
                     ]
                   },
@@ -40239,11 +40239,11 @@
                 "ElementName": "最高溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxTemperature": "21"
+                        "MaxTemperature": "19"
                       }
                     ]
                   },
@@ -40379,7 +40379,7 @@
                 "ElementName": "最低溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -40519,11 +40519,11 @@
                 "ElementName": "平均露點溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "DewPoint": "18"
+                        "DewPoint": "17"
                       }
                     ]
                   },
@@ -40659,11 +40659,11 @@
                 "ElementName": "平均相對濕度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "RelativeHumidity": "92"
+                        "RelativeHumidity": "90"
                       }
                     ]
                   },
@@ -40799,11 +40799,11 @@
                 "ElementName": "最高體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxApparentTemperature": "22"
+                        "MaxApparentTemperature": "17"
                       }
                     ]
                   },
@@ -40939,7 +40939,7 @@
                 "ElementName": "最低體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -41079,12 +41079,12 @@
                 "ElementName": "最大舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxComfortIndex": "21",
-                        "MaxComfortIndexDescription": "舒適"
+                        "MaxComfortIndex": "19",
+                        "MaxComfortIndexDescription": "稍有寒意"
                       }
                     ]
                   },
@@ -41234,7 +41234,7 @@
                 "ElementName": "最小舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -41389,7 +41389,7 @@
                 "ElementName": "風速",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -41544,7 +41544,7 @@
                 "ElementName": "風向",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -41684,7 +41684,7 @@
                 "ElementName": "12小時降雨機率",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -41824,7 +41824,7 @@
                 "ElementName": "天氣現象",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -42054,11 +42054,11 @@
                 "ElementName": "天氣預報綜合描述",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "WeatherDescription": "陰短暫陣雨。降雨機率80%。溫度攝氏17至21度。稍有寒意至舒適。偏北風 風速4級(每秒6公尺)。相對濕度92%。"
+                        "WeatherDescription": "陰短暫陣雨。降雨機率80%。溫度攝氏17至19度。稍有寒意。偏北風 風速4級(每秒6公尺)。相對濕度90%。"
                       }
                     ]
                   },
@@ -42202,11 +42202,11 @@
                 "ElementName": "平均溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "Temperature": "20"
+                        "Temperature": "19"
                       }
                     ]
                   },
@@ -42342,11 +42342,11 @@
                 "ElementName": "最高溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxTemperature": "22"
+                        "MaxTemperature": "20"
                       }
                     ]
                   },
@@ -42482,7 +42482,7 @@
                 "ElementName": "最低溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -42622,11 +42622,11 @@
                 "ElementName": "平均露點溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "DewPoint": "18"
+                        "DewPoint": "17"
                       }
                     ]
                   },
@@ -42762,11 +42762,11 @@
                 "ElementName": "平均相對濕度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "RelativeHumidity": "88"
+                        "RelativeHumidity": "86"
                       }
                     ]
                   },
@@ -42902,11 +42902,11 @@
                 "ElementName": "最高體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxApparentTemperature": "22"
+                        "MaxApparentTemperature": "19"
                       }
                     ]
                   },
@@ -43042,7 +43042,7 @@
                 "ElementName": "最低體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -43182,11 +43182,11 @@
                 "ElementName": "最大舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxComfortIndex": "21",
+                        "MaxComfortIndex": "20",
                         "MaxComfortIndexDescription": "舒適"
                       }
                     ]
@@ -43337,7 +43337,7 @@
                 "ElementName": "最小舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -43492,7 +43492,7 @@
                 "ElementName": "風速",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -43647,7 +43647,7 @@
                 "ElementName": "風向",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -43787,7 +43787,7 @@
                 "ElementName": "12小時降雨機率",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -43927,12 +43927,12 @@
                 "ElementName": "天氣現象",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "Weather": "陰時多雲短暫陣雨",
-                        "WeatherCode": "10"
+                        "Weather": "陰短暫陣雨",
+                        "WeatherCode": "11"
                       }
                     ]
                   },
@@ -44157,11 +44157,11 @@
                 "ElementName": "天氣預報綜合描述",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "WeatherDescription": "陰時多雲短暫陣雨。降雨機率30%。溫度攝氏18至22度。稍有寒意至舒適。偏北風 風速5級(每秒8公尺)。相對濕度88%。"
+                        "WeatherDescription": "陰短暫陣雨。降雨機率30%。溫度攝氏18至20度。稍有寒意至舒適。偏北風 風速5級(每秒8公尺)。相對濕度86%。"
                       }
                     ]
                   },
@@ -44305,11 +44305,11 @@
                 "ElementName": "平均溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "Temperature": "17"
+                        "Temperature": "16"
                       }
                     ]
                   },
@@ -44445,11 +44445,11 @@
                 "ElementName": "最高溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxTemperature": "19"
+                        "MaxTemperature": "17"
                       }
                     ]
                   },
@@ -44585,7 +44585,7 @@
                 "ElementName": "最低溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -44725,11 +44725,11 @@
                 "ElementName": "平均露點溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "DewPoint": "17"
+                        "DewPoint": "15"
                       }
                     ]
                   },
@@ -44865,11 +44865,11 @@
                 "ElementName": "平均相對濕度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "RelativeHumidity": "91"
+                        "RelativeHumidity": "90"
                       }
                     ]
                   },
@@ -45005,11 +45005,11 @@
                 "ElementName": "最高體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxApparentTemperature": "21"
+                        "MaxApparentTemperature": "18"
                       }
                     ]
                   },
@@ -45145,7 +45145,7 @@
                 "ElementName": "最低體感溫度",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -45285,11 +45285,11 @@
                 "ElementName": "最大舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "MaxComfortIndex": "19",
+                        "MaxComfortIndex": "17",
                         "MaxComfortIndexDescription": "稍有寒意"
                       }
                     ]
@@ -45440,7 +45440,7 @@
                 "ElementName": "最小舒適度指數",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -45595,12 +45595,12 @@
                 "ElementName": "風速",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "WindSpeed": "4",
-                        "BeaufortScale": "3"
+                        "WindSpeed": "3",
+                        "BeaufortScale": "2"
                       }
                     ]
                   },
@@ -45750,7 +45750,7 @@
                 "ElementName": "風向",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -45890,7 +45890,7 @@
                 "ElementName": "12小時降雨機率",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -46030,7 +46030,7 @@
                 "ElementName": "天氣現象",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
@@ -46260,11 +46260,11 @@
                 "ElementName": "天氣預報綜合描述",
                 "Time": [
                   {
-                    "StartTime": "2026-12-19T18:00:00+08:00",
+                    "StartTime": "2026-12-20T00:00:00+08:00",
                     "EndTime": "2026-12-20T06:00:00+08:00",
                     "ElementValue": [
                       {
-                        "WeatherDescription": "陰陣雨。降雨機率100%。溫度攝氏15至19度。寒冷至稍有寒意。偏北風 風速3級(每秒4公尺)。相對濕度91%。"
+                        "WeatherDescription": "陰陣雨。降雨機率100%。溫度攝氏15至17度。寒冷至稍有寒意。偏北風 風速2級(每秒3公尺)。相對濕度90%。"
                       }
                     ]
                   },
